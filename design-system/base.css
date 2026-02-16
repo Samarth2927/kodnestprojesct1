@@ -1,0 +1,67 @@
+/**
+ * KodNest Premium Build System — Base Styles
+ * 
+ * Clean reset. Typography. No decorative clutter.
+ */
+
+/* Font imports — Serif + Sans only */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--line-height-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  min-height: 100vh;
+}
+
+/* Headings — Serif, large, confident, generous spacing */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: var(--letter-spacing-tight);
+  margin: 0 0 var(--space-sm);
+  line-height: var(--line-height-tight);
+}
+
+h1 { font-size: var(--text-h1); }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+
+/* Body text — max 720px for readability */
+.text-block {
+  max-width: var(--text-max-width);
+  font-size: var(--text-body-large);
+  line-height: var(--line-height-relaxed);
+}
+
+/* Links */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition-duration) var(--transition-timing);
+}
+a:hover {
+  color: var(--color-text);
+}
+
+/* Focus — clear, not heavy */
+:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}

@@ -1,0 +1,67 @@
+/**
+ * KodNest Premium Build System — Design Tokens
+ * 
+ * Calm, Intentional, Coherent, Confident
+ * Maximum 4 colors. Consistent spacing. No visual drift.
+ */
+
+:root {
+  /* ─── Colors (4 only) ─── */
+  --color-bg: #F7F6F3;
+  --color-text: #111111;
+  --color-accent: #8B0000;
+  --color-success: #4A6B4A;
+  --color-warning: #8B6F47;
+
+  /* Semantic mappings */
+  --color-border: #E5E3DF;
+  --color-border-focus: #111111;
+  --color-text-muted: #5C5B57;
+
+  /* ─── Typography ─── */
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-sans: "IBM Plex Sans", "Helvetica Neue", "Segoe UI", sans-serif;
+
+  --text-h1: 2.5rem;
+  --text-h2: 2rem;
+  --text-h3: 1.5rem;
+  --text-body: 1rem;
+  --text-body-large: 1.125rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.8125rem;
+
+  --line-height-tight: 1.25;
+  --line-height-body: 1.6;
+  --line-height-relaxed: 1.8;
+  --line-height-loose: 2;
+
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.02em;
+
+  --text-max-width: 720px;
+
+  /* ─── Spacing (8px scale only) ─── */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* ─── Layout ─── */
+  --workspace-primary-ratio: 70%;
+  --workspace-secondary-ratio: 30%;
+  --layout-max-width: 1280px;
+  --sidebar-width: 320px;
+
+  /* ─── Components ─── */
+  --radius: 4px;
+  --radius-button: 4px;
+  --border-width: 1px;
+  --transition-duration: 150ms;
+  --transition-timing: ease-in-out;
+
+  /* Shadows: none or minimal */
+  --shadow-none: none;
+  --shadow-subtle: 0 1px 2px rgba(17, 17, 17, 0.04);
+}

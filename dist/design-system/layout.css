@@ -1,0 +1,146 @@
+/**
+ * KodNest Premium Build System — Layout Structure
+ * 
+ * Every page: Top Bar → Context Header → Workspace + Panel → Proof Footer
+ */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ─── Top Bar ─── */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: var(--border-width) solid var(--color-border);
+  background-color: white;
+}
+.top-bar__left {
+  font-family: var(--font-serif);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  color: var(--color-text);
+}
+.top-bar__center {
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+.top-bar__right {
+  /* Status badge lives here */
+}
+
+/* ─── Context Header ─── */
+.context-header {
+  padding: var(--space-lg) var(--space-md);
+  background-color: var(--color-bg);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+.context-header__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-h1);
+  font-weight: 600;
+  margin: 0 0 var(--space-xs);
+}
+.context-header__subtext {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+  margin: 0;
+  max-width: var(--text-max-width);
+}
+
+/* ─── Main Content Area ─── */
+.main-content {
+  display: flex;
+  flex: 1;
+  max-width: var(--layout-max-width);
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--space-md);
+  gap: var(--space-md);
+}
+
+/* Primary Workspace — 70% ─── */
+.workspace-primary {
+  flex: 1;
+  min-width: 0;
+  max-width: 70%;
+}
+.workspace-primary .card {
+  margin-bottom: var(--space-sm);
+}
+
+/* Secondary Panel — 30% ─── */
+.workspace-secondary {
+  width: var(--sidebar-width);
+  min-width: 280px;
+  padding-left: var(--space-md);
+  border-left: var(--border-width) solid var(--color-border);
+}
+.workspace-secondary__step {
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+  line-height: var(--line-height-relaxed);
+}
+.prompt-box {
+  background-color: white;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-sm);
+  font-family: monospace;
+  font-size: var(--text-caption);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.prompt-box__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-top: var(--space-sm);
+}
+
+/* Secondary panel action buttons: Copy, Build in Lovable, It Worked, Error, Add Screenshot */
+.panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-top: var(--space-md);
+}
+
+/* ─── Proof Footer ─── */
+.proof-footer {
+  padding: var(--space-sm) var(--space-md);
+  border-top: var(--border-width) solid var(--color-border);
+  background-color: white;
+}
+.proof-footer__checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  align-items: center;
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+.proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.proof-footer__checkbox {
+  width: 18px;
+  height: 18px;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  background: white;
+  accent-color: var(--color-accent);
+}
