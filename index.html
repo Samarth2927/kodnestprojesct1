@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System — Design Showcase</title>
+  <link rel="stylesheet" href="design-system/index.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- Top Bar -->
+    <header class="top-bar">
+      <div class="top-bar__left">Project Alpha</div>
+      <div class="top-bar__center">Step 2 / 5</div>
+      <div class="top-bar__right">
+        <span class="badge badge-active">In Progress</span>
+      </div>
+    </header>
+
+    <!-- Context Header -->
+    <section class="context-header">
+      <h1 class="context-header__title">Define the interface</h1>
+      <p class="context-header__subtext">Describe what the user sees and how they interact with it.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Primary Workspace -->
+      <div class="workspace-primary">
+        <div class="card">
+          <h3 class="card-title">Primary workspace area</h3>
+          <p class="text-block">Main product interaction happens here. Clean cards, predictable components, balanced padding. No crowding.</p>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Component preview</h3>
+          <div style="margin-bottom: var(--space-sm);">
+            <button class="btn btn-primary">Primary Button</button>
+            <button class="btn btn-secondary">Secondary</button>
+          </div>
+          <input type="text" class="input" placeholder="Input placeholder" style="max-width: 320px;">
+        </div>
+      </div>
+
+      <!-- Secondary Panel -->
+      <aside class="workspace-secondary">
+        <p class="workspace-secondary__step">Short step explanation. One or two sentences. Calm, clear, purposeful.</p>
+        <div class="prompt-box">Copyable prompt text goes here. Monospace. User can select and copy.</div>
+        <div class="prompt-box__actions">
+          <button class="btn btn-primary">Copy</button>
+          <button class="btn btn-secondary">Build in Lovable</button>
+        </div>
+        <div class="panel-actions">
+          <button class="btn btn-ghost">It Worked</button>
+          <button class="btn btn-ghost">Error</button>
+          <button class="btn btn-ghost">Add Screenshot</button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Proof Footer -->
+    <footer class="proof-footer">
+      <div class="proof-footer__checklist">
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="UI Built"> UI Built
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="Logic Working"> Logic Working
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="Test Passed"> Test Passed
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="Deployed"> Deployed
+        </label>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
